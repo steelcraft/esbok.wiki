@@ -1,5 +1,6 @@
 Спроектирована под масштабируемость, изоляцию книг, общие ресурсы и автоматизацию CI/CD.
 
+```
 esbok/
 ├── 📄 README.md
 ├── 📄 CONTRIBUTING.md
@@ -45,3 +46,4 @@ esbok/
 │   └── 📄 validate-syntax.sh
 ├── 📁 dist/                         # ⛔ Gitignored. Вывод сборки: dist/<book>/
 └── 📄 Makefile                      # Единый интерфейс: make dev, make build, make clean
+```
