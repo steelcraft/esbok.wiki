@@ -13,18 +13,12 @@ books/_template/
     └── ch01.adoc          # Заготовка первой главы
 ```
 
-Новую книгу можно создать двумя способами:
-
-- Вручную:
-```
-cp -r books/_template books/my-new-book
-# отредактировать books/my-new-book/book.adoc
-# добавить книгу в .github/workflows/ci-build.yml
-```
-- Через Makefile:
-```
+📋 Следующие шаги:
+- Скопируйте шаблон для новой книги:<br>
+cp -r {TEMPLATE_DIR} books/<название-книги>
+- Или используйте make-цель:<br>
 make init-book
-# интерактивно ввести название книги
-```
+- Отредактируйте books/<название-книги>/book.adoc
+- Добавьте книгу в .github/workflows/ci-build.yml (matrix.book)
 
 Все пути в <tt>book.adoc</tt> настроены на использование общих ресурсов из <tt>shared/</tt> через <tt>{docdir}/../../shared/</tt>, поэтому шаблон сразу готов к работе в моно-репо.
