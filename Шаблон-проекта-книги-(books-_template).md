@@ -15,10 +15,10 @@ books/_template/
 
 📋 Следующие шаги:
 - Скопируйте шаблон для новой книги:<br>
-cp -r {TEMPLATE_DIR} books/<название-книги>
+<tt>cp -r {TEMPLATE_DIR} books/<название-книги></tt>
 - Или используйте make-цель:<br>
-make init-book
-- Отредактируйте books/<название-книги>/book.adoc
-- Добавьте книгу в .github/workflows/ci-build.yml (matrix.book)
+<tt>make init-book</tt>
+- Отредактируйте <tt>books/<название-книги>/book.adoc</tt>
+- Добавьте книгу в <tt>.github/workflows/ci-build.yml (matrix.book)</tt>
 
 Все пути в <tt>book.adoc</tt> настроены на использование общих ресурсов из <tt>shared/</tt> через <tt>{docdir}/../../shared/</tt>, поэтому шаблон сразу готов к работе в моно-репо.
